@@ -26,7 +26,7 @@ From the global OpenCode configuration directory (normally `~/.config/opencode`)
 git clone https://github.com/troyan-dy/opencode-desktop-chat-wordmark.git local-themes/chat-wordmark
 ```
 
-Add the following entries to the existing `plugins` array in your global `opencode.jsonc`:
+Add the following entry to the existing `plugins` array in your global `opencode.jsonc`:
 
 ```jsonc
 {
@@ -41,3 +41,12 @@ Add the following entries to the existing `plugins` array in your global `openco
 Open a new session to see `zalupAI` in place of the default wordmark. To change the label, edit the CSS `content` in `gui-experimental.cjs`.
 
 This plugin uses the [experimental OpenCode Desktop GUI plugin API](https://opencode.ai/docs/build/plugins/gui).
+
+## Verification
+
+Run local syntax and unit checks with Node.js:
+
+```sh
+node --check gui-experimental.cjs
+node --test
+```
